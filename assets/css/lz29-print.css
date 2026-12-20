@@ -1,0 +1,7 @@
+body>*:not(main),main>*:not(.cb-printout),.hdr,.ftr{display:none!important}
+body{background:#fff!important}
+.cb-printout{display:block!important}
+.cb-printout .pp{position:relative;width:100%;height:96vh;page-break-after:always;break-after:page;overflow:hidden;border:1px solid #eee}
+.cb-printout .cb-face{position:absolute;inset:0;transform:none!important;backface-visibility:visible!important}
+.cb-printout .pr-act{display:none!important}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}

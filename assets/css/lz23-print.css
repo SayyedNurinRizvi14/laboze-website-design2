@@ -1,0 +1,5 @@
+.hdr,.ftr,.snd,#gl,.vignette,.grain,.od-film,.od-acts,.od-crate,.od-note,.toast,.crumb{display:none!important}
+body{background:#fff!important;color:#000!important}
+*{color:#000!important;background:none!important;box-shadow:none!important;-webkit-text-fill-color:#000!important}
+.od-g{display:block}.od-items li,.od-card,.od-track li{border:1px solid #ccc!important;break-inside:avoid}
+.od-items img{background:#fff!important}

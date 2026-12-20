@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboze | Laboratory Equipment &amp; Scientific Supplies</title>
+<meta name="description" content="Laboze supplies laboratory instruments, glassware, shakers, stirrers and ultrasonic cleaners for research, testing and teaching labs.">
+<meta name="theme-color" content="#06030b">
+<link rel="icon" href="assets/img/laboze-mark.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Laboze">
+<meta property="og:title" content="Laboze | Laboratory Equipment &amp; Scientific Supplies">
+<meta property="og:description" content="Shakers, stirrers, ultrasonic cleaners and 120+ categories of laboratory equipment for research, testing and teaching labs.">
+<meta property="og:image" content="assets/img/laboze-logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Laboze","description":"Laboratory equipment and scientific supplies for research, testing and teaching labs.","logo":"assets/img/laboze-logo.png"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Sora:wght@100..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/lz4.css">
+<link rel="stylesheet" href="assets/css/lz5.css">
+<script>document.documentElement.classList.remove('no-js');if('scrollRestoration' in history)history.scrollRestoration='manual';if(location.hash){try{sessionStorage.setItem('lz-hash',location.hash)}catch(e){}history.replaceState(null,'',location.pathname+location.search);}window.scrollTo(0,0);</script>
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a[href$='.html'], a[href*='.html?']"},"eagerness":"moderate"}],"prerender":[{"where":{"selector_matches":"a[href$='.html'], a[href*='.html?']"},"eagerness":"conservative"}]}</script>
+</head>
+<body data-page="home" class="is-gated">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="gate is-loading" id="gate" role="dialog" aria-modal="true" aria-label="Welcome to Laboze">
+  <div class="gate-frame">
+    <p class="g-tl">Laboze</p>
+    <p class="g-tr">Science</p>
+    <div class="g-l"><b class="g-num">124<sup>+</sup></b><p class="mono">categories of<br>laboratory equipment</p></div>
+    <div class="g-r glass"><p class="mono">Built for</p><b>Research<br>Testing<br>Teaching</b></div>
+    <p class="g-bl mono"><span class="pulse"></span>Touch to open the lab</p>
+        <div class="g-load" id="gLoad" aria-hidden="true"><span class="g-cnt" id="gCnt">000</span><span class="g-bar"><i id="gBar"></i></span><p class="mono">Preparing the lab</p></div>
+    <button class="g-open" id="gateOpen" type="button"><span class="g-ring"></span><span class="g-ring r2"></span><span class="g-txt">Open</span></button>
+  </div>
+</div>
+
+<header class="hdr" id="hdr">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="Laboze home">
+      <img class="l-l" src="assets/img/laboze-logo-light.png" alt="Laboze" width="320" height="63">
+      <img class="l-d" src="assets/img/laboze-logo.png" alt="Laboze" width="320" height="63">
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="allproduct.html">Products</a>
+      <a href="allcatalog.html">Catalogs</a>
+      <a href="aboutus.html">About</a>
+      <a href="blog.html">Insights</a>
+      <a href="contactus.html">Contact</a>
+    </nav>
+    <div class="acts">
+      <a class="ico" href="searchproduct.html" aria-label="Search products"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+      <a class="ico" href="addtocart.html" aria-label="Enquiry list"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 14h9"/></svg><span class="dot" id="enqCount"></span></a>
+      <a class="ico" href="signin.html" aria-label="Sign in"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+      <a class="btn" href="contactus.html">Request a quote <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <button class="ico burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <a href="index.html">Home</a>
+  <a href="allproduct.html">Products</a>
+  <a href="allcatalog.html">Catalogs</a>
+  <a href="aboutus.html">About</a>
+  <a href="blog.html">Insights</a>
+  <a href="career.html">Careers</a>
+  <a href="contactus.html">Contact</a>
+  <a class="btn light" href="contactus.html">Request a quote <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+</div>
+
+<main id="main">
+
+  <section class="sc hero" id="hero" data-s="0" data-dim="1" data-hdr="dark" data-ch="Discovery">
+    <div class="hero-in">
+      <p class="mono h-tag rv-h">Laboratory equipment &amp; scientific instruments</p>
+      <h1 class="hero-t" aria-label="Precision in motion">
+        <span class="ln l1"><span class="rv-w kin" data-kin>Precision</span></span>
+        <span class="ln l2"><em class="rv-w">in motion.</em></span>
+      </h1>
+      <div class="hero-b">
+        <p class="hero-p rv-h">Shakers, stirrers, ultrasonic cleaners and 120+ categories of lab equipment, with fast quotations and specialists who understand the bench.</p>
+        <div class="hero-c rv-h">
+          <a class="btn neon" href="allproduct.html">Explore equipment <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn ghost" href="contactus.html">Request a quote</a>
+        </div>
+      </div>
+      <div class="hero-meta rv-h">
+        <p class="mono">Scroll to explore</p><span class="sline"><i></i></span><p class="mono drag-hint">Drag to rotate &middot; Click to energise</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc mani" id="mani" data-s="0" data-dim=".35" data-hdr="dark" data-ch="Manifesto">
+    <div class="wrap">
+      <p class="mono">Why Laboze</p>
+      <p class="mani-t" id="maniT">Every discovery begins on a bench. Laboze equips research, testing and teaching labs with the instruments they trust, so your team spends less time sourcing and more time finding what comes next.</p>
+    </div>
+  </section>
+
+  <section class="sc bench" id="bench" data-s="1" data-dim="1" data-hdr="dark" data-ch="The bench">
+    <div class="wrap bench-in">
+      <div class="bench-txt">
+        <p class="mono">The bench</p>
+        <h2 class="big">From flask<br>to <em>finding.</em></h2>
+        <p class="lead">Mixing, heating, shaking and cleaning: the everyday work that every result depends on. Three families of instruments, chosen for accuracy and built to run all day.</p>
+      </div>
+      <div class="bench-cards">
+        <a class="fcard glass" href="category.html?f=shaker" data-depth="1"><img src="assets/img/products/bzdts-501.webp" alt=""><div><p class="mono">01</p><h3>Laboratory Shakers</h3><span>Orbital, linear and 3D motion</span></div></a>
+        <a class="fcard glass" href="category.html?f=stirrer" data-depth="2"><img src="assets/img/products/bzhms-501.webp" alt=""><div><p class="mono">02</p><h3>Stirrers</h3><span>Magnetic and hotplate stirring</span></div></a>
+        <a class="fcard glass" href="category.html?f=ultrasonic" data-depth="3"><img src="assets/img/products/bzmu-501.webp" alt=""><div><p class="mono">03</p><h3>Ultrasonic Cleaners</h3><span>From mini to multi-tank systems</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc prods" id="products" data-s="1" data-dim=".3" data-hdr="dark" data-ch="Equipment">
+    <div class="wrap">
+      <div class="sec-h">
+        <div><p class="mono">Featured equipment</p><h2 class="big">Built for the<br>bench, <em>every day.</em></h2></div>
+        <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">Laboratory Shaker</button><button role="tab" aria-selected="false" data-t="1">Stirrer</button><button role="tab" aria-selected="false" data-t="2">Ultrasonic Cleaners</button></div>
+      </div>
+      <div class="ppanels">
+<div class="ppanel on" role="tabpanel" data-p="0"><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZDS-502"><img src="assets/img/products/bzds-502.webp" alt="3D Oscillator Shaker BZDS-502" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZDS-502</p><h3><a href="description.html?c=BZDS-502">3D Oscillator Shaker</a></h3>
+            <ul><li><span>Display</span><b>LCD</b></li><li><span>Tilt Angle</span><b>10°</b></li><li><span>Speed</span><b>10 – 80 rpm</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="3D Oscillator Shaker BZDS-502">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZSS-501"><img src="assets/img/products/bzss-501.webp" alt="Circular Shaker BZSS-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZSS-501</p><h3><a href="description.html?c=BZSS-501">Circular Shaker</a></h3>
+            <ul><li><span>Amplitude</span><b>20 mm</b></li><li><span>Speed Range</span><b>40 – 200 rpm</b></li><li><span>Time Range</span><b>1 min – 19 h 59 min</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Circular Shaker BZSS-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZDTS-501"><img src="assets/img/products/bzdts-501.webp" alt="Desktop Shaker BZDTS-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZDTS-501</p><h3><a href="description.html?c=BZDTS-501">Desktop Shaker</a></h3>
+            <ul><li><span>Volume</span><b>70 L</b></li><li><span>Temperature Range</span><b>5 – 60 °C</b></li><li><span>Resolution</span><b>0.1 °C</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Desktop Shaker BZDTS-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZSK-501"><img src="assets/img/products/bzsk-501.webp" alt="Digital Shaker BZSK-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZSK-501</p><h3><a href="description.html?c=BZSK-501">Digital Shaker</a></h3>
+            <ul><li><span>Shaking Mode</span><b>Orbital / Linear</b></li><li><span>Orbital Diameter</span><b>Φ 10 mm</b></li><li><span>Speed Range</span><b>20 – 500 rpm</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Digital Shaker BZSK-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article></div>
+<div class="ppanel" role="tabpanel" data-p="1"><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZHMS-501"><img src="assets/img/products/bzhms-501.webp" alt="Hotplate Magnetic Stirrer BZHMS-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZHMS-501</p><h3><a href="description.html?c=BZHMS-501">Hotplate Magnetic Stirrer</a></h3>
+            <ul><li><span>Plate Material</span><b>Stainless steel coated ceramic</b></li><li><span>Max. Sample Volume</span><b>20 L</b></li><li><span>Max. Stir Bar Length</span><b>80 mm</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Hotplate Magnetic Stirrer BZHMS-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZLM-501"><img src="assets/img/products/bzlm-501.webp" alt="Large Capacity Magnetic Stirrer BZLM-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZLM-501</p><h3><a href="description.html?c=BZLM-501">Large Capacity Magnetic Stirrer</a></h3>
+            <ul><li><span>Max. Stirring Volume</span><b>10 L</b></li><li><span>Speed Range</span><b>50 – 1500 rpm</b></li><li><span>Speed Accuracy</span><b>± 10 rpm</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Large Capacity Magnetic Stirrer BZLM-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZHS-601"><img src="assets/img/products/bzhs-601.webp" alt="Magnetic Hotplate Stirrer BZHS-601" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZHS-601</p><h3><a href="description.html?c=BZHS-601">Magnetic Hotplate Stirrer</a></h3>
+            <ul><li><span>Control</span><b>Digital control panel</b></li><li><span>Function</span><b>Heating &amp; stirring</b></li><li><span>Motor</span><b>Brushless motor</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Magnetic Hotplate Stirrer BZHS-601">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZMS-501"><img src="assets/img/products/bzms-501.webp" alt="Magnetic Stirrer BZMS-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZMS-501</p><h3><a href="description.html?c=BZMS-501">Magnetic Stirrer</a></h3>
+            <ul><li><span>Speed Range</span><b>150 – 1600 rpm</b></li><li><span>Max. Volume</span><b>10 L</b></li><li><span>Plate Material</span><b>Ceramic-coated aluminium</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Magnetic Stirrer BZMS-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article></div>
+<div class="ppanel" role="tabpanel" data-p="2"><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZUC-603"><img src="assets/img/products/bzuc-603.webp" alt="Industrial Ultrasonic Cleaner BZUC-603" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZUC-603</p><h3><a href="description.html?c=BZUC-603">Industrial Ultrasonic Cleaner</a></h3>
+            <ul><li><span>Tank Capacity</span><b>2 L</b></li><li><span>Ultrasonic Power</span><b>60 W</b></li><li><span>Frequency</span><b>40 kHz</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Industrial Ultrasonic Cleaner BZUC-603">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZUM-501"><img src="assets/img/products/bzum-501.webp" alt="Mini Ultrasonic Cleaner BZUM-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZUM-501</p><h3><a href="description.html?c=BZUM-501">Mini Ultrasonic Cleaner</a></h3>
+            <ul><li><span>Capacity</span><b>0.8 L</b></li><li><span>Frequency</span><b>40 kHz</b></li><li><span>Display</span><b>Mechanical</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Mini Ultrasonic Cleaner BZUM-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZMU-501"><img src="assets/img/products/bzmu-501.webp" alt="Multi-Function Ultrasonic Cleaner BZMU-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZMU-501</p><h3><a href="description.html?c=BZMU-501">Multi-Function Ultrasonic Cleaner</a></h3>
+            <ul><li><span>Tank Capacity</span><b>2.2 L</b></li><li><span>Heating Power</span><b>100 W</b></li><li><span>Ultrasonic Power</span><b>160 W</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Multi-Function Ultrasonic Cleaner BZMU-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article><article class="pc" data-tilt>
+            <a class="pc-img" href="description.html?c=BZMTU-501"><img src="assets/img/products/bzmtu-501.webp" alt="Multi-Tank Ultrasonic Cleaning System BZMTU-501" loading="lazy" width="600" height="600"></a>
+            <div class="pc-b"><p class="mono">BZMTU-501</p><h3><a href="description.html?c=BZMTU-501">Multi-Tank Ultrasonic Cleaning System</a></h3>
+            <ul><li><span>Capacity</span><b>45 L</b></li><li><span>Cleaning Heater</span><b>20 – 95 °C</b></li><li><span>Drying Heater</span><b>20 – 95 °C</b></li></ul>
+            <div class="pc-a"><a class="pc-q" href="contactus.html" data-quote="Multi-Tank Ultrasonic Cleaning System BZMTU-501">Get quote</a><a class="pc-c" href="singlecatalog.html">Catalog</a></div></div>
+          </article></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc scan" id="scan" data-s="2" data-dim=".25" data-hdr="dark" data-ch="Inside the instrument">
+    <div class="scan-pin">
+      <div class="wrap scan-in">
+        <div class="scan-txt">
+          <p class="mono">Inside the instrument</p>
+          <h2 class="big">Every spec,<br><em>in the open.</em></h2>
+          <p class="lead">Magnetic Hotplate Stirrer BZHS-601. Clear specifications on every product, so you can compare, decide and request a quote with confidence.</p>
+          <a class="btn ghost" href="description.html?c=BZHS-601">View full specification</a>
+        </div>
+        <div class="scan-stage">
+          <div class="scan-glow"></div>
+          <img class="scan-img" src="assets/img/products/bzhs-601.webp" alt="Magnetic Hotplate Stirrer BZHS-601" width="600" height="600">
+          <span class="scan-line"></span>
+          <div class="co co0"><i></i><p class="mono">Control</p><b>Digital control panel</b></div><div class="co co1"><i></i><p class="mono">Function</p><b>Heating &amp; stirring</b></div><div class="co co2"><i></i><p class="mono">Motor</p><b>Brushless motor</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc proc" id="proc" data-s="2" data-dim=".9" data-hdr="dark" data-ch="Process">
+    <div class="proc-pin">
+      <div class="wrap proc-head"><p class="mono">How we work</p><h2 class="big">Four steps.<br><em>Zero guesswork.</em></h2></div>
+      <div class="proc-track" id="procTrack">
+        <article class="pcard glass"><p class="pn">01</p><h3>Choose</h3><p>Browse 120+ categories or tell us about your application. We help you shortlist the right instrument.</p></article>
+        <article class="pcard glass"><p class="pn">02</p><h3>Quote</h3><p>Add products to your enquiry list and receive a clear, itemised quotation from our team.</p></article>
+        <article class="pcard glass"><p class="pn">03</p><h3>Deliver</h3><p>Your equipment is packed with care and dispatched to your lab, with documentation included.</p></article>
+        <article class="pcard glass"><p class="pn">04</p><h3>Support</h3><p>Setup guidance, catalogs and specialists on hand whenever your team needs help.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc build" id="builder" data-s="2" data-dim=".3" data-hdr="dark" data-ch="Build your lab">
+    <div class="wrap">
+      <div class="sec-h">
+        <div><p class="mono">Build your lab</p><h2 class="big">Your lab,<br><em>assembled.</em></h2>
+        <p class="lead">Pick the kind of lab you run and start from a suggested kit. Keep what you need, remove what you don&rsquo;t, then send it as one enquiry.</p></div>
+        <div class="seg" role="tablist" aria-label="Lab type">
+          <button role="tab" aria-selected="true" data-k="research"><b>Research</b><span>Discovery &amp; R&amp;D</span></button>
+          <button role="tab" aria-selected="false" data-k="testing"><b>Testing &amp; QC</b><span>Routine analysis</span></button>
+          <button role="tab" aria-selected="false" data-k="teaching"><b>Teaching</b><span>Schools &amp; colleges</span></button>
+        </div>
+      </div>
+      <div class="bl">
+        <div class="bl-grid" id="blGrid"></div>
+        <aside class="bl-sum glass">
+          <p class="mono">Your kit</p>
+          <p class="bl-n"><b id="blN">4</b> instruments</p>
+          <ol id="blList"></ol>
+          <button class="btn neon bl-go" id="blGo" type="button">Add kit to enquiry <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+          <p class="bl-ok" id="blOk" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </div>
+    <script type="application/json" id="kitData">{"research": [{"code": "BZDS-502", "name": "3D Oscillator Shaker", "img": "assets/img/products/bzds-502.webp", "spec": "Display: LCD"}, {"code": "BZHS-601", "name": "Magnetic Hotplate Stirrer", "img": "assets/img/products/bzhs-601.webp", "spec": "Control: Digital control panel"}, {"code": "BZMU-501", "name": "Multi-Function Ultrasonic Cleaner", "img": "assets/img/products/bzmu-501.webp", "spec": "Tank Capacity: 2.2 L"}, {"code": "BZSK-501", "name": "Digital Shaker", "img": "assets/img/products/bzsk-501.webp", "spec": "Shaking Mode: Orbital / Linear"}], "testing": [{"code": "BZDTS-501", "name": "Desktop Shaker", "img": "assets/img/products/bzdts-501.webp", "spec": "Volume: 70 L"}, {"code": "BZLM-501", "name": "Large Capacity Magnetic Stirrer", "img": "assets/img/products/bzlm-501.webp", "spec": "Max. Stirring Volume: 10 L"}, {"code": "BZUC-603", "name": "Industrial Ultrasonic Cleaner", "img": "assets/img/products/bzuc-603.webp", "spec": "Tank Capacity: 2 L"}, {"code": "BZHMS-501", "name": "Hotplate Magnetic Stirrer", "img": "assets/img/products/bzhms-501.webp", "spec": "Plate Material: Stainless steel coated ceramic"}], "teaching": [{"code": "BZSS-501", "name": "Circular Shaker", "img": "assets/img/products/bzss-501.webp", "spec": "Amplitude: 20 mm"}, {"code": "BZMS-501", "name": "Magnetic Stirrer", "img": "assets/img/products/bzms-501.webp", "spec": "Speed Range: 150 – 1600 rpm"}, {"code": "BZUM-501", "name": "Mini Ultrasonic Cleaner", "img": "assets/img/products/bzum-501.webp", "spec": "Capacity: 0.8 L"}, {"code": "BZHMS-501", "name": "Hotplate Magnetic Stirrer", "img": "assets/img/products/bzhms-501.webp", "spec": "Plate Material: Stainless steel coated ceramic"}]}</script>
+  </section>
+
+  <section class="sc team" id="team" data-s="3" data-dim=".55" data-hdr="dark" data-ch="Teamwork">
+    <div class="team-pin">
+      <div class="wrap team-head">
+        <p class="mono">Teamwork</p>
+        <h2 class="big">Teamwork behind<br><em>every result.</em></h2>
+        <p class="lead">Scientists, technicians and our own specialists, working side by side from the first question to the final measurement.</p>
+      </div>
+      <div class="ring3d" id="ring3d">
+        <figure class="rt"><video src="assets/video/team.mp4" poster="assets/video/team.webp" muted loop playsinline preload="none"></video><figcaption class="mono">Collaborate</figcaption></figure>
+        <figure class="rt"><video src="assets/video/consult.mp4" poster="assets/video/consult.webp" muted loop playsinline preload="none"></video><figcaption class="mono">Consult</figcaption></figure>
+        <figure class="rt"><video src="assets/video/analyse.mp4" poster="assets/video/analyse.webp" muted loop playsinline preload="none"></video><figcaption class="mono">Analyse</figcaption></figure>
+        <figure class="rt"><video src="assets/video/review.mp4" poster="assets/video/review.webp" muted loop playsinline preload="none"></video><figcaption class="mono">Review</figcaption></figure>
+        <figure class="rt"><video src="assets/video/team2.mp4" poster="assets/video/team2.webp" muted loop playsinline preload="none"></video><figcaption class="mono">Discover</figcaption></figure>
+        <figure class="rt"><video src="assets/video/lab-line.mp4" poster="assets/video/lab-line.webp" muted loop playsinline preload="none"></video><figcaption class="mono">Equip</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc cta" id="cta" data-s="4" data-dim=".8" data-hdr="dark" data-ch="Begin">
+    <div class="wrap cta-in">
+      <p class="mono">Begin</p>
+      <h2 class="cta-t"><span class="kin" data-kin>Let&rsquo;s equip your</span><br><em>next discovery.</em></h2>
+      <div class="hero-c">
+        <a class="btn neon" href="contactus.html">Request a quote <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="btn ghost" href="allcatalog.html">Download catalogs</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Turn sound on"><span class="snd-b"><i></i><i></i><i></i><i></i></span><span class="mono snd-t">Sound off</span></button>
+<div class="pt" id="pt" aria-hidden="true"><img src="assets/img/laboze-mark.png" alt=""></div>
+<aside class="hud" aria-hidden="true">
+  <p class="mono hud-ch" id="hudCh">Discovery</p>
+  <div class="hud-bar"><i id="hudBar"></i></div>
+  <p class="mono hud-n" id="hudN">01</p>
+</aside>
+
+<footer class="ftr" data-hdr="dark">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div>
+        <h2>Precision,<br><em class="s">delivered.</em></h2>
+        <p>Laboratory equipment and scientific supplies for research, testing and teaching labs.</p>
+        <a class="btn light" href="contactus.html">Contact us <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+      <div class="ftr-cols">
+        <div><h4>Products</h4><a href="allproduct.html">All products</a><a href="finder.html">Product finder</a><a href="category.html">Categories</a><a href="subcategory.html">Subcategories</a><a href="section.html">Sections</a><a href="compare.html">Compare</a><a href="showroom.html">Virtual showroom</a><a href="searchproduct.html">Search</a></div>
+        <div><h4>Learn</h4><a href="resources.html">Resource centre</a><a href="guides.html">Application guides</a><a href="explained.html">Engineering, explained</a><a href="inside.html">Inside the stirrer</a><a href="ultrasonic.html">Inside the ultrasonic cleaner</a><a href="shaker.html">Inside the shaker</a><a href="academy.html">Laboze Academy</a><a href="glossary.html">Lab glossary</a><a href="blog.html">Insights</a></div>
+        <div><h4>Lab tools</h4><a href="tools.html">Lab calculators</a><a href="protocols.html">Protocol builder</a><a href="labsetup.html">Lab setup planner</a><a href="teamhub.html">Lab team hub</a><a href="dashboard.html">Lab dashboard</a><a href="tags.html">Asset tags</a><a href="register.html">Register instrument</a><a href="demo.html">Book a demo</a></div>
+        <div><h4>Company</h4><a href="aboutus.html">About us</a><a href="industries.html">Industries</a><a href="career.html">Careers</a><a href="partners.html">Partners</a><a href="allcatalog.html">All catalogs</a><a href="singlecatalog.html">Product catalog</a><a href="gallery.html">Gallery</a><a href="press.html">Brand &amp; media kit</a><a href="contactus.html">Contact</a></div>
+        <div><h4>Support</h4><a href="help.html">Help centre</a><a href="faq.html">FAQ</a><a href="service.html">Service &amp; AMC</a><a href="shipping.html">Shipping &amp; returns</a><a href="safety.html">Safety centre</a><a href="track.html">Track a request</a><a href="preferences.html">Display &amp; accessibility</a></div>
+        <div><h4>Account</h4><a href="signin.html">Sign in</a><a href="signup.html">Create account</a><a href="myaccount.html">My account</a><a href="orderdetails.html">Enquiry history</a><a href="addtocart.html">Enquiry list</a><a href="bulk.html">Bulk quotes</a></div>
+      </div>
+    </div>
+    <div class="ftr-bot">
+      <span>&copy; <span id="yr">2026</span> Laboze. All rights reserved.</span>
+      <nav aria-label="Legal"><a href="privacypolicy.html">Privacy policy</a><a href="termsandconditions.html">Terms &amp; conditions</a><a href="sitemap.html">Sitemap</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/vendor/three.bundle.min.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/lz4-scene.js"></script>
+<script src="assets/js/lz4.js"></script>
+<script src="assets/js/lz5.js"></script>
+</body>
+</html>

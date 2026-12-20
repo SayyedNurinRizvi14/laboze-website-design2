@@ -1,0 +1,16 @@
+@page{size:A4;margin:16mm}
+body{background:#fff!important;color:#111!important}
+body>*:not(.print-sheet){display:none!important}
+.print-sheet{display:block!important;font-family:Inter,Arial,sans-serif;color:#111}
+.print-sheet header{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:3px solid #7018a0;margin-bottom:22px}
+.print-sheet header img{height:42px}
+.print-sheet header p{margin:0;text-align:right;font-size:11px;color:#555;line-height:1.5}
+.ps-top{display:flex;gap:24px;align-items:center;margin-bottom:22px}
+.ps-top img{width:190px;height:190px;object-fit:contain;border:1px solid #e5e0ea;border-radius:14px;padding:10px}
+.ps-c{margin:0;font:600 12px/1 monospace;color:#7018a0;letter-spacing:.08em}
+.ps-top h1{margin:8px 0 6px;font-size:28px;line-height:1.1}
+.ps-top p{margin:4px 0;font-size:13px;color:#444}
+.print-sheet table{width:100%;border-collapse:collapse;font-size:13px}
+.print-sheet th,.print-sheet td{text-align:left;padding:10px 12px;border-bottom:1px solid #e5e0ea}
+.print-sheet th{width:38%;color:#555;font-weight:500;background:#f7f4fa}
+.print-sheet footer{margin-top:26px;padding-top:12px;border-top:1px solid #e5e0ea;font-size:11px;color:#666}

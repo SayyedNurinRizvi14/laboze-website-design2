@@ -1,0 +1,9 @@
+.hdr,.ftr,.snd,.hud,.pt,.grain,canvas,.shp-hero,.shp-est,.shp-ret,.shp-war,.shp-toc,.shp-toast{display:none!important}
+html,body{background:#fff!important;color:#111!important}
+.shp-pol{padding:0!important}
+.shp-pg{display:block!important}
+.shp-doc h3{color:#111!important;font-size:18pt!important}
+.shp-doc p{color:#222!important;font-size:11pt!important;max-width:none!important}
+.shp-doc article{border-color:#ddd!important;break-inside:avoid}
+.shp-ph{background:#ffe4d4!important;color:#7a2e00!important}
+.shp-upd a{color:#111!important}

@@ -1,0 +1,9 @@
+@import url("lz10-print.css");
+@page{size:A4 landscape;margin:12mm}
+.print-sheet .pc-t th,.print-sheet .pc-t td{vertical-align:top}
+.print-sheet .pc-t thead th{background:#fff;font-size:14px;font-weight:600;color:#111;text-align:left}
+.print-sheet .pc-t thead img{display:block;width:110px;height:110px;object-fit:contain;border:1px solid #e5e0ea;border-radius:10px;padding:6px;margin-bottom:8px}
+.print-sheet .pc-t thead span{display:block;font:600 11px/1.4 monospace;color:#7018a0}
+.print-sheet .pc-t tbody th{width:22%}
+.ps-note{margin-top:18px;padding:12px 14px;border:1px solid #e5e0ea;border-radius:10px;font-size:13px}
+.ps-note p{margin:6px 0 0;white-space:pre-wrap}

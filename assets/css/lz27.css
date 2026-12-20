@@ -1,0 +1,81 @@
+.toast{position:fixed;left:50%;bottom:30px;z-index:90;transform:translate(-50%,30px);opacity:0;padding:13px 20px;border-radius:99px;background:#fff;color:#1b1224;font:600 14px/1 var(--f-b);pointer-events:none;transition:opacity .35s,transform .5s var(--ease)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+body[data-page="signin"] #gl{opacity:.25}
+.si{display:grid;grid-template-columns:1.15fr 1fr;min-height:100vh}
+.si-art{position:relative;overflow:hidden;background:#07040c;border-right:1px solid rgba(255,255,255,.06)}
+.si-art canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.si-art::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,4,12,.85),rgba(7,4,12,0) 55%),radial-gradient(ellipse at 20% 80%,rgba(7,4,12,.6),transparent 60%);pointer-events:none}
+.si-art-in{position:absolute;left:clamp(28px,5vw,80px);right:clamp(28px,4vw,60px);bottom:clamp(36px,7vh,80px);z-index:2}
+.si-k{margin:0 0 16px;color:rgba(255,255,255,.6)}
+.si-big{margin:0 0 34px;font:500 clamp(46px,5.6vw,96px)/.95 var(--f-d);letter-spacing:-.055em;color:#fff}
+.si-big em{font-family:var(--f-s);font-style:italic;font-weight:400;background:linear-gradient(100deg,#e3c6ff,#ffb48c);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+.si-stack{display:flex;flex-wrap:wrap;gap:10px}
+.si-card{display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 20px 40px -20px rgba(0,0,0,.6)}
+.si-ic{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.08);color:#ffd2bb}
+.si-card b{display:block;font:500 14.5px/1.2 var(--f-b);color:#fff}
+.si-card span:not(.si-ic){font-size:12.5px;color:rgba(255,255,255,.55)}
+.si-side{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(110px,14vh,140px) clamp(20px,4vw,64px) 40px;background:linear-gradient(180deg,#0b0712,#08050d)}
+.si-box{width:100%;max-width:420px}
+.si-logo{width:40px;height:40px;object-fit:contain;margin-bottom:26px}
+.si-t{font:500 32px/1.1 var(--f-d);letter-spacing:-.035em;margin:0 0 8px;color:#fff}
+.si-sub{margin:0 0 28px;color:rgba(255,255,255,.55);font-size:15px;line-height:1.55}
+.si-f{position:relative;display:flex;flex-direction:column;gap:8px}
+.si-f>span{font:500 13px/1 var(--f-b);color:rgba(255,255,255,.7)}
+.si-f input{height:50px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#fff;font:400 16px/1 var(--f-b);transition:border-color .2s,box-shadow .2s,background .2s}
+.si-f input::placeholder{color:rgba(255,255,255,.3)}
+.si-f input:hover{border-color:rgba(255,255,255,.22)}
+.si-f input:focus{outline:none;border-color:#a24dff;background:rgba(162,77,255,.06);box-shadow:0 0 0 4px rgba(162,77,255,.18)}
+.si-f input[aria-invalid="true"]{border-color:#ff6b5a;box-shadow:0 0 0 4px rgba(255,107,90,.14)}
+.si-hint{min-height:20px;margin:8px 0 6px;font-size:13px;color:rgba(255,255,255,.5)}
+.si-hint button{border:0;background:none;padding:0;color:#ffb48c;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.si-hint.bad{color:#ff9b8a}
+.si-btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border:0;border-radius:12px;background:#fff;color:#14091f;font:600 15px/1 var(--f-b);cursor:pointer;overflow:hidden;transition:transform .2s,box-shadow .3s}
+.si-btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(162,77,255,.25) 50%,transparent 70%);transform:translateX(-100%);transition:transform .8s var(--ease)}
+.si-btn:hover::before{transform:translateX(100%)}
+.si-btn:hover{box-shadow:0 10px 40px -10px rgba(196,139,255,.6)}
+.si-btn:active{transform:scale(.99)}
+.si-btn .ic{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#14091f;color:#fff}
+.si-btn[aria-busy="true"]{pointer-events:none;color:transparent}
+.si-btn[aria-busy="true"]::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;border:2px solid #14091f;border-right-color:transparent;animation:siSp .7s linear infinite}
+@keyframes siSp{to{transform:rotate(360deg)}}
+.si-who{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;margin-bottom:18px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);color:#fff;text-align:left;cursor:pointer}
+.si-who:hover{border-color:rgba(255,255,255,.22)}
+.si-av{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(140deg,#7018a0,#f86018);font:600 14px/1 var(--f-d);flex:none}
+.si-who b{display:block;font:500 14.5px/1.2 var(--f-b);word-break:break-all}
+.si-who em{font-style:normal;font-size:12.5px;color:rgba(255,255,255,.5)}
+.si-chg{margin-left:auto;font-size:13px;color:#ffb48c}
+.si-opts{display:grid;gap:8px;margin-bottom:14px}
+.si-opt{position:relative;display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);cursor:pointer;transition:border-color .2s,background .2s}
+.si-opt input{appearance:none;flex:none;width:18px;height:18px;margin:2px 0 0;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:grid;place-items:center}
+.si-opt input:checked{border-color:#c48bff}
+.si-opt input:checked::after{content:"";width:8px;height:8px;border-radius:50%;background:#c48bff}
+.si-opt:has(input:checked){border-color:rgba(196,139,255,.55);background:rgba(162,77,255,.07)}
+.si-opt input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.si-opt b{display:block;font:500 14.5px/1.2 var(--f-b);color:#fff;margin-bottom:3px}
+.si-opt em{font-style:normal;font-size:13px;color:rgba(255,255,255,.5)}
+.si-rec{position:absolute;right:12px;top:12px;font:500 10px/1 var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:#ffb48c;font-style:normal}
+.si-pw{margin-bottom:12px}
+.si-pw input{padding-right:50px}
+.si-eye{position:absolute;right:6px;bottom:6px;width:38px;height:38px;border:0;border-radius:10px;background:transparent;color:rgba(255,255,255,.6);display:grid;place-items:center}
+.si-eye .e2,.si-eye[aria-pressed="true"] .e1{display:none}
+.si-eye[aria-pressed="true"] .e2{display:block}
+.si-caps{margin:8px 0 0;font-size:12.5px;color:#ffb48c}
+.si-link{display:inline-block;margin-top:10px;font-size:13px;color:rgba(255,255,255,.6);text-decoration:underline;text-underline-offset:3px}
+.si-link:hover{color:#fff}
+.si-rem{display:flex;align-items:center;gap:10px;margin:4px 0 4px;font-size:13.5px;color:rgba(255,255,255,.65);cursor:pointer}
+.si-rem input{position:absolute;opacity:0}
+.si-rem span{position:relative;width:34px;height:20px;border-radius:99px;background:rgba(255,255,255,.15);transition:background .2s}
+.si-rem span::after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .25s var(--ease)}
+.si-rem input:checked+span{background:#7018a0}
+.si-rem input:checked+span::after{transform:translateX(14px)}
+.si-rem input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.si-err{min-height:20px;margin:8px 0;color:#ff9b8a;font-size:13.5px}
+.si-foot{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);font-size:14px;color:rgba(255,255,255,.55)}
+.si-foot p{margin:0 0 8px}
+.si-foot a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.si-dev{display:flex;align-items:center;gap:8px;font:500 11px/1.4 var(--f-m);letter-spacing:.06em;color:rgba(255,255,255,.4)!important}
+.si-dev::before{content:"";width:6px;height:6px;border-radius:50%;background:#3ddc84;flex:none}
+.si-legal{margin:28px 0 0;font-size:12.5px;color:rgba(255,255,255,.4);text-align:center}
+.si-legal a{color:rgba(255,255,255,.65)}
+@media (max-width:960px){.si{grid-template-columns:1fr}.si-art{min-height:46vh;border-right:0;border-bottom:1px solid rgba(255,255,255,.06)}.si-art-in{bottom:28px}.si-big{margin-bottom:20px}.si-card.c3{display:none}.si-side{padding-top:44px}}
+@media (max-width:520px){.si-card.c2{display:none}.si-art{min-height:52vh}}

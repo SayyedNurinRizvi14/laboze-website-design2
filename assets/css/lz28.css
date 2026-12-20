@@ -1,0 +1,66 @@
+.su-art{display:flex;align-items:center;justify-content:center}
+.su-art::after{background:radial-gradient(ellipse at 50% 50%,rgba(7,4,12,.15),rgba(7,4,12,.75) 80%)}
+.su-stage{position:relative;z-index:2;width:min(560px,86%);padding-top:60px}
+.su-stage .si-k{text-align:center}
+.ws{border-radius:22px;overflow:hidden;background:rgba(14,9,22,.72);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);box-shadow:0 50px 100px -30px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.1);transform:perspective(1400px) rotateX(var(--rx,6deg)) rotateY(var(--ry,-10deg));transition:transform .8s var(--ease)}
+.ws-top{display:flex;align-items:center;gap:12px;height:38px;padding:0 14px;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03)}
+.ws-dots{display:flex;gap:6px}.ws-dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.18)}
+.ws-top .mono{color:rgba(255,255,255,.45);font-size:10.5px}
+.ws-body{padding:22px}
+.ws-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.ws-av{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:linear-gradient(140deg,#7018a0,#f86018);font:600 18px/1 var(--f-d);color:#fff;flex:none;transition:transform .4s var(--ease)}
+.ws-head .mono{margin:0 0 4px;color:#ffb48c;font-size:10.5px}
+.ws-hi{margin:0;font:500 26px/1.1 var(--f-d);letter-spacing:-.035em;color:#fff}
+.ws-role{margin-left:auto;padding:6px 10px;border-radius:99px;background:rgba(196,139,255,.15);border:1px solid rgba(196,139,255,.35);font:500 11px/1 var(--f-m);letter-spacing:.06em;color:#e3c6ff;white-space:nowrap}
+.ws-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:14px}
+.ws-tile{padding:12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.ws-tile .mono{display:block;font-size:9.5px;color:rgba(255,255,255,.45);margin-bottom:6px}
+.ws-tile b{font:500 26px/1 var(--f-d);color:#fff}
+.ws-ring{display:flex;align-items:center;gap:8px}
+.ws-ring svg{width:44px;height:44px;transform:rotate(-90deg);flex:none}
+.ws-ring circle{fill:none;stroke:rgba(255,255,255,.1);stroke-width:5}
+#wsR{stroke:#ff7a3d;stroke-linecap:round;stroke-dasharray:157;stroke-dashoffset:157;transition:stroke-dashoffset .8s var(--ease)}
+.ws-ring b{display:block;font-size:18px}
+.ws-ring em{font-style:normal;font-size:9.5px;color:rgba(255,255,255,.45)}
+.ws-team{display:flex;align-items:center;justify-content:space-between;padding:12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
+.ws-team .mono{font-size:10px;color:rgba(255,255,255,.45)}
+.ws-avs{display:flex}
+.ws-avs span{display:grid;place-items:center;width:30px;height:30px;margin-left:-8px;border-radius:50%;border:2px solid #120a1c;font:600 11px/1 var(--f-d);color:#fff}
+.ws-add{background:rgba(255,255,255,.1);color:rgba(255,255,255,.6)!important}
+.ws-lab{margin-top:10px;padding:10px 12px;border-radius:12px;background:linear-gradient(120deg,rgba(112,24,160,.3),rgba(248,96,24,.12));font-size:13px;color:#fff}
+.su-note{margin:22px 0 0;text-align:center;font-size:13px;color:rgba(255,255,255,.55)}
+.su-prog{height:3px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden;margin-bottom:16px}
+.su-prog i{display:block;height:100%;width:50%;background:linear-gradient(90deg,#7018a0,#f86018);transition:width .6s var(--ease)}
+.su-step{margin:0 0 14px;color:rgba(255,255,255,.45)}
+#suS1 .si-f+.si-hint{margin-bottom:10px}
+.su-or{margin:18px 0 0;font-size:14px;color:rgba(255,255,255,.55);text-align:center}
+.su-or a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.su-lbl{margin:18px 0 10px;font:500 13px/1 var(--f-b);color:rgba(255,255,255,.7)}
+.su-lbl em{font-style:normal;color:rgba(255,255,255,.4);font-weight:400}
+.su-chips{display:flex;flex-wrap:wrap;gap:6px}
+.su-chip{position:relative;cursor:pointer}
+.su-chip input{position:absolute;opacity:0}
+.su-chip span{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12);font:500 13.5px/1 var(--f-b);color:rgba(255,255,255,.7);transition:all .2s}
+.su-chip:hover span{border-color:rgba(255,255,255,.3);color:#fff}
+.su-chip input:checked+span{background:#fff;color:#14091f;border-color:#fff}
+.su-chip input:focus-visible+span{outline:2px solid #c48bff;outline-offset:2px}
+.su-inv{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:50px;padding:7px 10px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03)}
+.su-inv:focus-within{border-color:#a24dff;box-shadow:0 0 0 4px rgba(162,77,255,.18)}
+.su-inv input{flex:1;min-width:180px;height:34px;border:0;background:transparent;color:#fff;font:400 15px/1 var(--f-b);outline:none}
+.su-inv span{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 4px 0 10px;border-radius:8px;background:rgba(162,77,255,.2);font-size:13px;color:#fff}
+.su-inv span button{width:20px;height:20px;border:0;border-radius:6px;background:rgba(255,255,255,.12);color:#fff;line-height:1}
+.su-ok{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13.5px;color:rgba(255,255,255,.65);cursor:pointer}
+.su-ok input{position:absolute;opacity:0}
+.su-ok span{flex:none;width:18px;height:18px;margin-top:1px;border-radius:5px;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:all .2s}
+.su-ok input:checked+span{background:#fff;border-color:#fff}
+.su-ok input:checked+span::after{content:"";width:8px;height:5px;border:2px solid #14091f;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.su-ok input:focus-visible+span{outline:2px solid #c48bff;outline-offset:2px}
+.su-ok em{font-style:normal}
+.su-ok em a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.su-ok small{color:rgba(255,255,255,.4)}
+.su-back{display:block;margin:12px auto 0;border:0;background:none;color:rgba(255,255,255,.55);font:500 14px/1 var(--f-b);cursor:pointer;padding:8px}
+.su-back:hover{color:#fff}
+@media (max-width:960px){.su-stage{padding:90px 0 30px}.ws{transform:none}}
+@media (max-width:520px){.ws-grid{grid-template-columns:1fr 1fr}.ws-ring{grid-column:1/-1}.ws-hi{font-size:21px}}
+body[data-page="signin"] .hud{display:none}
+@media (max-width:960px){.su .si-side{order:-1;padding-top:110px}.su-stage{padding:40px 0 40px}}

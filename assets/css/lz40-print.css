@@ -1,0 +1,8 @@
+body.rs-printing>*:not(.rs-modal){display:none!important}
+body.rs-printing{background:#fff!important}
+body.rs-printing .rs-modal{position:static;display:block;padding:0}
+body.rs-printing .rs-scrim,body.rs-printing .rs-mbar{display:none!important}
+body.rs-printing .rs-mbox{width:auto;max-height:none;border:0;box-shadow:none;background:#fff;border-radius:0}
+body.rs-printing .rs-paper{padding:0;background:#fff;overflow:visible}
+body.rs-printing .rs-doc{box-shadow:none;max-width:none;width:100%;aspect-ratio:auto;min-height:96vh;padding:0}
+@page{size:A4;margin:16mm}
