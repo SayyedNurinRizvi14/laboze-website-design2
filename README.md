@@ -1,5 +1,7 @@
 # Laboze Website - Design 2
 
+**Live website:** https://sayyednurinrizvi14.github.io/laboze-website-design2/
+
 A complete website for **Laboze**, a laboratory equipment brand, covering every need of a lab customer from finding a product to service and support.
 
 ## Pages (58)
